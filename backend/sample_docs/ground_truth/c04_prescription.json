@@ -1,0 +1,28 @@
+{
+ "name": "c04_prescription",
+ "patient": {
+  "name": "Ayesha Khan",
+  "age": "34",
+  "sex": "female",
+  "id": "CC-10428",
+  "doctor": "Dr. Imran Shah"
+ },
+ "tests": [],
+ "text": [
+  "Al-Shifa Diagnostic Laboratory, Peshawar",
+  "PRESCRIPTION",
+  "Patient Name: Ayesha Khan     Age/Sex: 34 Y / F     Patient ID: CC-10428",
+  "Collected: 14/03/2026     Reported: 14/03/2026     Referred By: Dr. Imran Shah",
+  "Rx",
+  "1. Tab. Ferrous Sulfate 200 mg BD x 30 days",
+  "2. Tab. Folic Acid 5 mg OD x 30 days",
+  "3. Cap. Vitamin B12 500 mcg OD x 30 days",
+  "Follow up after 4 weeks with repeat CBC"
+ ],
+ "kind": "prescription",
+ "medications": [
+  "Ferrous Sulfate",
+  "Folic Acid",
+  "Vitamin B12"
+ ]
+}

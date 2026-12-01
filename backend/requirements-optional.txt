@@ -1,0 +1,7 @@
+# NOT installed/tested in the build sandbox (model hosts unreachable there)
+psycopg[binary]>=3.1        # PostgreSQL driver: CARECHAIN_DATABASE_URL=postgresql+psycopg://user:pw@host/db
+paddleocr>=2.7              # optional OCR fallback (needs paddlepaddle + model download)
+paddlepaddle>=2.6
+transformers>=4.40          # optional TrOCR handwriting recogniser (CARECHAIN_HANDWRITING_ENGINE=trocr)
+torch
+firebase-admin>=6.5         # optional Firebase Auth/Storage adapters (see docs/FIREBASE.md)

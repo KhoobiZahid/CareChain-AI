@@ -1,0 +1,421 @@
+{
+ "summary": {
+  "documents": 4,
+  "gt_rows": 63,
+  "value_precision": 0.9833,
+  "value_recall": 0.9365,
+  "value_f1": 0.9593,
+  "field_accuracy": {
+   "value": "59/62 = 0.952",
+   "unit": "57/62 = 0.919",
+   "range": "58/62 = 0.935",
+   "status": "61/62 = 0.984"
+  },
+  "silent_errors_total": 0,
+  "flagged_errors_total": 8,
+  "mean_text_token_recall": 0.864
+ },
+ "documents": [
+  {
+   "doc": "s06_scanned_multipage.pdf",
+   "kind": "scanned_pdf_multipage",
+   "detected_kind": "scanned_pdf",
+   "pages": 3,
+   "seconds": 72.7,
+   "text_token_recall": 0.8825,
+   "gt_rows": 27,
+   "value_correct": 23,
+   "missing_or_wrong_value": 4,
+   "extra_rows": 1,
+   "field_acc": {
+    "value": "23/26",
+    "unit": "25/26",
+    "range": "25/26",
+    "status": "25/26"
+   },
+   "field_counts": {
+    "value": [
+     23,
+     26
+    ],
+    "unit": [
+     25,
+     26
+    ],
+    "range": [
+     25,
+     26
+    ],
+    "status": [
+     25,
+     26
+    ]
+   },
+   "silent_errors": 0,
+   "flagged_errors": 3,
+   "header_correct": {
+    "name": true,
+    "age": true,
+    "sex": true,
+    "id": true
+   },
+   "needs_review": true,
+   "warnings": [
+    "Page 1: Page rasterised at 300 dpi and OCR'd (no usable text layer).",
+    "Page 1: 1 numeric value(s) were read differently by independent passes; flagged for review.",
+    "Page 2: Page rasterised at 300 dpi and OCR'd (no usable text layer).",
+    "Page 2: 4 numeric value(s) were read differently by independent passes; flagged for review.",
+    "Page 3: Page rasterised at 300 dpi and OCR'd (no usable text layer)."
+   ],
+   "errors": [],
+   "details": [
+    {
+     "test": "MCV",
+     "wrong": [
+      "value"
+     ],
+     "expected": [
+      "72.5",
+      "fL",
+      80,
+      100,
+      "LOW"
+     ],
+     "got": [
+      "12.5",
+      "fL",
+      80.0,
+      100.0,
+      "LOW"
+     ],
+     "confidence_level": "low",
+     "flagged": true
+    },
+    {
+     "test": "Total Leucocyte Count",
+     "wrong": [
+      "value",
+      "unit",
+      "range",
+      "status"
+     ],
+     "expected": [
+      "7.2",
+      "x10^3/uL",
+      4.0,
+      11.0,
+      "NORMAL"
+     ],
+     "got": [
+      "",
+      null,
+      null,
+      null,
+      "UNKNOWN"
+     ],
+     "confidence_level": "low",
+     "flagged": true
+    },
+    {
+     "test": "Albumin",
+     "wrong": [
+      "value"
+     ],
+     "expected": [
+      "3.1",
+      "g/dL",
+      3.5,
+      5.0,
+      "LOW"
+     ],
+     "got": [
+      "3",
+      "g/dL",
+      3.5,
+      5.0,
+      "LOW"
+     ],
+     "confidence_level": "low",
+     "flagged": true
+    },
+    {
+     "test": "HbA1c",
+     "error": "MISSING"
+    }
+   ],
+   "tests_ordered": [],
+   "meds": []
+  },
+  {
+   "doc": "s08_rotated_90.png",
+   "kind": "rotated_90",
+   "detected_kind": "image",
+   "pages": 1,
+   "seconds": 17.6,
+   "text_token_recall": 0.8603,
+   "gt_rows": 12,
+   "value_correct": 12,
+   "missing_or_wrong_value": 0,
+   "extra_rows": 0,
+   "field_acc": {
+    "value": "12/12",
+    "unit": "10/12",
+    "range": "11/12",
+    "status": "12/12"
+   },
+   "field_counts": {
+    "value": [
+     12,
+     12
+    ],
+    "unit": [
+     10,
+     12
+    ],
+    "range": [
+     11,
+     12
+    ],
+    "status": [
+     12,
+     12
+    ]
+   },
+   "silent_errors": 0,
+   "flagged_errors": 2,
+   "header_correct": {
+    "name": true,
+    "age": true,
+    "sex": true,
+    "id": true
+   },
+   "needs_review": true,
+   "warnings": [
+    "Page 1: 4 numeric value(s) were read differently by independent passes; flagged for review."
+   ],
+   "errors": [],
+   "details": [
+    {
+     "test": "RBC Count",
+     "wrong": [
+      "unit",
+      "range"
+     ],
+     "expected": [
+      "3.6",
+      "10^6/uL",
+      4.1,
+      5.1,
+      "LOW"
+     ],
+     "got": [
+      "3.6",
+      "/uL",
+      41.0,
+      51.0,
+      "LOW"
+     ],
+     "confidence_level": "low",
+     "flagged": true
+    },
+    {
+     "test": "Platelet Count",
+     "wrong": [
+      "unit"
+     ],
+     "expected": [
+      "385",
+      "x10^3/uL",
+      150,
+      450,
+      "NORMAL"
+     ],
+     "got": [
+      "385",
+      "%",
+      150.0,
+      450.0,
+      "NORMAL"
+     ],
+     "confidence_level": "medium",
+     "flagged": true
+    }
+   ],
+   "tests_ordered": [],
+   "meds": []
+  },
+  {
+   "doc": "s09_rotated_180.png",
+   "kind": "rotated_180",
+   "detected_kind": "image",
+   "pages": 1,
+   "seconds": 17.8,
+   "text_token_recall": 0.8603,
+   "gt_rows": 12,
+   "value_correct": 12,
+   "missing_or_wrong_value": 0,
+   "extra_rows": 0,
+   "field_acc": {
+    "value": "12/12",
+    "unit": "10/12",
+    "range": "11/12",
+    "status": "12/12"
+   },
+   "field_counts": {
+    "value": [
+     12,
+     12
+    ],
+    "unit": [
+     10,
+     12
+    ],
+    "range": [
+     11,
+     12
+    ],
+    "status": [
+     12,
+     12
+    ]
+   },
+   "silent_errors": 0,
+   "flagged_errors": 2,
+   "header_correct": {
+    "name": true,
+    "age": true,
+    "sex": true,
+    "id": true
+   },
+   "needs_review": true,
+   "warnings": [
+    "Page 1: 4 numeric value(s) were read differently by independent passes; flagged for review."
+   ],
+   "errors": [],
+   "details": [
+    {
+     "test": "RBC Count",
+     "wrong": [
+      "unit",
+      "range"
+     ],
+     "expected": [
+      "3.6",
+      "10^6/uL",
+      4.1,
+      5.1,
+      "LOW"
+     ],
+     "got": [
+      "3.6",
+      "/uL",
+      41.0,
+      51.0,
+      "LOW"
+     ],
+     "confidence_level": "low",
+     "flagged": true
+    },
+    {
+     "test": "Platelet Count",
+     "wrong": [
+      "unit"
+     ],
+     "expected": [
+      "385",
+      "x10^3/uL",
+      150,
+      450,
+      "NORMAL"
+     ],
+     "got": [
+      "385",
+      "%",
+      150.0,
+      450.0,
+      "NORMAL"
+     ],
+     "confidence_level": "medium",
+     "flagged": true
+    }
+   ],
+   "tests_ordered": [],
+   "meds": []
+  },
+  {
+   "doc": "s10_skew_6deg.png",
+   "kind": "skew",
+   "detected_kind": "image",
+   "pages": 1,
+   "seconds": 17.5,
+   "text_token_recall": 0.8529,
+   "gt_rows": 12,
+   "value_correct": 12,
+   "missing_or_wrong_value": 0,
+   "extra_rows": 0,
+   "field_acc": {
+    "value": "12/12",
+    "unit": "12/12",
+    "range": "11/12",
+    "status": "12/12"
+   },
+   "field_counts": {
+    "value": [
+     12,
+     12
+    ],
+    "unit": [
+     12,
+     12
+    ],
+    "range": [
+     11,
+     12
+    ],
+    "status": [
+     12,
+     12
+    ]
+   },
+   "silent_errors": 0,
+   "flagged_errors": 1,
+   "header_correct": {
+    "name": true,
+    "age": true,
+    "sex": true,
+    "id": true
+   },
+   "needs_review": true,
+   "warnings": [
+    "Page 1: 4 numeric value(s) were read differently by independent passes; flagged for review."
+   ],
+   "errors": [],
+   "details": [
+    {
+     "test": "RBC Count",
+     "wrong": [
+      "range"
+     ],
+     "expected": [
+      "3.6",
+      "10^6/uL",
+      4.1,
+      5.1,
+      "LOW"
+     ],
+     "got": [
+      "3.6",
+      "106/uL",
+      41.0,
+      51.0,
+      "LOW"
+     ],
+     "confidence_level": "low",
+     "flagged": true
+    }
+   ],
+   "tests_ordered": [],
+   "meds": []
+  }
+ ]
+}

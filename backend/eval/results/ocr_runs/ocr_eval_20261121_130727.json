@@ -1,0 +1,776 @@
+{
+ "summary": {
+  "documents": 13,
+  "gt_rows": 140,
+  "value_precision": 1.0,
+  "value_recall": 0.9929,
+  "value_f1": 0.9964,
+  "field_accuracy": {
+   "value": "139/140 = 0.993",
+   "unit": "137/140 = 0.979",
+   "range": "138/140 = 0.986",
+   "status": "139/140 = 0.993"
+  },
+  "silent_errors_total": 0,
+  "flagged_errors_total": 4,
+  "mean_text_token_recall": 0.97
+ },
+ "documents": [
+  {
+   "doc": "c01_consultation.pdf",
+   "kind": "consultation",
+   "detected_kind": "digital_pdf",
+   "pages": 1,
+   "seconds": 0.2,
+   "text_token_recall": 1.0,
+   "gt_rows": 0,
+   "value_correct": 0,
+   "missing_or_wrong_value": 0,
+   "extra_rows": 0,
+   "field_acc": {
+    "value": "0/0",
+    "unit": "0/0",
+    "range": "0/0",
+    "status": "0/0"
+   },
+   "field_counts": {
+    "value": [
+     0,
+     0
+    ],
+    "unit": [
+     0,
+     0
+    ],
+    "range": [
+     0,
+     0
+    ],
+    "status": [
+     0,
+     0
+    ]
+   },
+   "silent_errors": 0,
+   "flagged_errors": 0,
+   "header_correct": {
+    "name": true,
+    "age": true,
+    "sex": true,
+    "id": true
+   },
+   "needs_review": false,
+   "warnings": [],
+   "errors": [],
+   "details": [],
+   "tests_ordered": [
+    "CBC",
+    "LFT",
+    "Ferritin"
+   ],
+   "meds": []
+  },
+  {
+   "doc": "c02_cbc_report.pdf",
+   "kind": "digital_pdf",
+   "detected_kind": "digital_pdf",
+   "pages": 1,
+   "seconds": 0.1,
+   "text_token_recall": 1.0,
+   "gt_rows": 12,
+   "value_correct": 12,
+   "missing_or_wrong_value": 0,
+   "extra_rows": 0,
+   "field_acc": {
+    "value": "12/12",
+    "unit": "12/12",
+    "range": "12/12",
+    "status": "12/12"
+   },
+   "field_counts": {
+    "value": [
+     12,
+     12
+    ],
+    "unit": [
+     12,
+     12
+    ],
+    "range": [
+     12,
+     12
+    ],
+    "status": [
+     12,
+     12
+    ]
+   },
+   "silent_errors": 0,
+   "flagged_errors": 0,
+   "header_correct": {
+    "name": true,
+    "age": true,
+    "sex": true,
+    "id": true
+   },
+   "needs_review": false,
+   "warnings": [],
+   "errors": [],
+   "details": [],
+   "tests_ordered": [],
+   "meds": []
+  },
+  {
+   "doc": "c03_lft_report.pdf",
+   "kind": "digital_pdf",
+   "detected_kind": "digital_pdf",
+   "pages": 1,
+   "seconds": 0.0,
+   "text_token_recall": 1.0,
+   "gt_rows": 7,
+   "value_correct": 7,
+   "missing_or_wrong_value": 0,
+   "extra_rows": 0,
+   "field_acc": {
+    "value": "7/7",
+    "unit": "7/7",
+    "range": "7/7",
+    "status": "7/7"
+   },
+   "field_counts": {
+    "value": [
+     7,
+     7
+    ],
+    "unit": [
+     7,
+     7
+    ],
+    "range": [
+     7,
+     7
+    ],
+    "status": [
+     7,
+     7
+    ]
+   },
+   "silent_errors": 0,
+   "flagged_errors": 0,
+   "header_correct": {
+    "name": true,
+    "age": true,
+    "sex": true,
+    "id": true
+   },
+   "needs_review": false,
+   "warnings": [],
+   "errors": [],
+   "details": [],
+   "tests_ordered": [],
+   "meds": []
+  },
+  {
+   "doc": "c04_prescription.pdf",
+   "kind": "prescription",
+   "detected_kind": "digital_pdf",
+   "pages": 1,
+   "seconds": 0.0,
+   "text_token_recall": 1.0,
+   "gt_rows": 0,
+   "value_correct": 0,
+   "missing_or_wrong_value": 0,
+   "extra_rows": 0,
+   "field_acc": {
+    "value": "0/0",
+    "unit": "0/0",
+    "range": "0/0",
+    "status": "0/0"
+   },
+   "field_counts": {
+    "value": [
+     0,
+     0
+    ],
+    "unit": [
+     0,
+     0
+    ],
+    "range": [
+     0,
+     0
+    ],
+    "status": [
+     0,
+     0
+    ]
+   },
+   "silent_errors": 0,
+   "flagged_errors": 0,
+   "header_correct": {
+    "name": true,
+    "age": true,
+    "sex": true,
+    "id": true
+   },
+   "needs_review": true,
+   "warnings": [],
+   "errors": [],
+   "details": [],
+   "tests_ordered": [],
+   "meds": [
+    "Ferrous Sulfate",
+    "Folic Acid",
+    "Vitamin B12"
+   ]
+  },
+  {
+   "doc": "c05_cbc_repeat.pdf",
+   "kind": "digital_pdf",
+   "detected_kind": "digital_pdf",
+   "pages": 1,
+   "seconds": 0.0,
+   "text_token_recall": 1.0,
+   "gt_rows": 12,
+   "value_correct": 12,
+   "missing_or_wrong_value": 0,
+   "extra_rows": 0,
+   "field_acc": {
+    "value": "12/12",
+    "unit": "12/12",
+    "range": "12/12",
+    "status": "12/12"
+   },
+   "field_counts": {
+    "value": [
+     12,
+     12
+    ],
+    "unit": [
+     12,
+     12
+    ],
+    "range": [
+     12,
+     12
+    ],
+    "status": [
+     12,
+     12
+    ]
+   },
+   "silent_errors": 0,
+   "flagged_errors": 0,
+   "header_correct": {
+    "name": true,
+    "age": true,
+    "sex": true,
+    "id": true
+   },
+   "needs_review": false,
+   "warnings": [],
+   "errors": [],
+   "details": [],
+   "tests_ordered": [],
+   "meds": []
+  },
+  {
+   "doc": "c06_cbc_conflict_same_date.pdf",
+   "kind": "digital_pdf",
+   "detected_kind": "digital_pdf",
+   "pages": 1,
+   "seconds": 0.1,
+   "text_token_recall": 1.0,
+   "gt_rows": 12,
+   "value_correct": 12,
+   "missing_or_wrong_value": 0,
+   "extra_rows": 0,
+   "field_acc": {
+    "value": "12/12",
+    "unit": "12/12",
+    "range": "12/12",
+    "status": "12/12"
+   },
+   "field_counts": {
+    "value": [
+     12,
+     12
+    ],
+    "unit": [
+     12,
+     12
+    ],
+    "range": [
+     12,
+     12
+    ],
+    "status": [
+     12,
+     12
+    ]
+   },
+   "silent_errors": 0,
+   "flagged_errors": 0,
+   "header_correct": {
+    "name": true,
+    "age": true,
+    "sex": true,
+    "id": true
+   },
+   "needs_review": false,
+   "warnings": [],
+   "errors": [],
+   "details": [],
+   "tests_ordered": [],
+   "meds": []
+  },
+  {
+   "doc": "s01_digital_cbc.pdf",
+   "kind": "digital_pdf",
+   "detected_kind": "digital_pdf",
+   "pages": 1,
+   "seconds": 0.0,
+   "text_token_recall": 1.0,
+   "gt_rows": 12,
+   "value_correct": 12,
+   "missing_or_wrong_value": 0,
+   "extra_rows": 0,
+   "field_acc": {
+    "value": "12/12",
+    "unit": "12/12",
+    "range": "12/12",
+    "status": "12/12"
+   },
+   "field_counts": {
+    "value": [
+     12,
+     12
+    ],
+    "unit": [
+     12,
+     12
+    ],
+    "range": [
+     12,
+     12
+    ],
+    "status": [
+     12,
+     12
+    ]
+   },
+   "silent_errors": 0,
+   "flagged_errors": 0,
+   "header_correct": {
+    "name": true,
+    "age": true,
+    "sex": true,
+    "id": true
+   },
+   "needs_review": false,
+   "warnings": [],
+   "errors": [],
+   "details": [],
+   "tests_ordered": [],
+   "meds": []
+  },
+  {
+   "doc": "s02_digital_multipage.pdf",
+   "kind": "digital_pdf",
+   "detected_kind": "digital_pdf",
+   "pages": 3,
+   "seconds": 0.1,
+   "text_token_recall": 1.0,
+   "gt_rows": 27,
+   "value_correct": 27,
+   "missing_or_wrong_value": 0,
+   "extra_rows": 0,
+   "field_acc": {
+    "value": "27/27",
+    "unit": "27/27",
+    "range": "27/27",
+    "status": "27/27"
+   },
+   "field_counts": {
+    "value": [
+     27,
+     27
+    ],
+    "unit": [
+     27,
+     27
+    ],
+    "range": [
+     27,
+     27
+    ],
+    "status": [
+     27,
+     27
+    ]
+   },
+   "silent_errors": 0,
+   "flagged_errors": 0,
+   "header_correct": {
+    "name": true,
+    "age": true,
+    "sex": true,
+    "id": true
+   },
+   "needs_review": false,
+   "warnings": [],
+   "errors": [],
+   "details": [],
+   "tests_ordered": [],
+   "meds": []
+  },
+  {
+   "doc": "s03_digital_ruled.pdf",
+   "kind": "digital_pdf_ruled",
+   "detected_kind": "digital_pdf",
+   "pages": 2,
+   "seconds": 0.1,
+   "text_token_recall": 1.0,
+   "gt_rows": 15,
+   "value_correct": 15,
+   "missing_or_wrong_value": 0,
+   "extra_rows": 0,
+   "field_acc": {
+    "value": "15/15",
+    "unit": "15/15",
+    "range": "15/15",
+    "status": "15/15"
+   },
+   "field_counts": {
+    "value": [
+     15,
+     15
+    ],
+    "unit": [
+     15,
+     15
+    ],
+    "range": [
+     15,
+     15
+    ],
+    "status": [
+     15,
+     15
+    ]
+   },
+   "silent_errors": 0,
+   "flagged_errors": 0,
+   "header_correct": {
+    "name": true,
+    "age": true,
+    "sex": true,
+    "id": true
+   },
+   "needs_review": false,
+   "warnings": [],
+   "errors": [],
+   "details": [],
+   "tests_ordered": [],
+   "meds": []
+  },
+  {
+   "doc": "s04_digital_reverse_cols.pdf",
+   "kind": "digital_pdf",
+   "detected_kind": "digital_pdf",
+   "pages": 1,
+   "seconds": 0.0,
+   "text_token_recall": 1.0,
+   "gt_rows": 7,
+   "value_correct": 7,
+   "missing_or_wrong_value": 0,
+   "extra_rows": 0,
+   "field_acc": {
+    "value": "7/7",
+    "unit": "7/7",
+    "range": "7/7",
+    "status": "7/7"
+   },
+   "field_counts": {
+    "value": [
+     7,
+     7
+    ],
+    "unit": [
+     7,
+     7
+    ],
+    "range": [
+     7,
+     7
+    ],
+    "status": [
+     7,
+     7
+    ]
+   },
+   "silent_errors": 0,
+   "flagged_errors": 0,
+   "header_correct": {
+    "name": true,
+    "age": true,
+    "sex": true,
+    "id": true
+   },
+   "needs_review": false,
+   "warnings": [],
+   "errors": [],
+   "details": [],
+   "tests_ordered": [],
+   "meds": []
+  },
+  {
+   "doc": "s05_scanned_cbc.pdf",
+   "kind": "scanned_pdf",
+   "detected_kind": "scanned_pdf",
+   "pages": 1,
+   "seconds": 27.3,
+   "text_token_recall": 0.8235,
+   "gt_rows": 12,
+   "value_correct": 11,
+   "missing_or_wrong_value": 1,
+   "extra_rows": 0,
+   "field_acc": {
+    "value": "11/12",
+    "unit": "10/12",
+    "range": "11/12",
+    "status": "11/12"
+   },
+   "field_counts": {
+    "value": [
+     11,
+     12
+    ],
+    "unit": [
+     10,
+     12
+    ],
+    "range": [
+     11,
+     12
+    ],
+    "status": [
+     11,
+     12
+    ]
+   },
+   "silent_errors": 0,
+   "flagged_errors": 2,
+   "header_correct": {
+    "name": true,
+    "age": true,
+    "sex": true,
+    "id": true
+   },
+   "needs_review": true,
+   "warnings": [
+    "Page 1: Page rasterised at 300 dpi and OCR'd (no usable text layer).",
+    "Page 1: 1 numeric value(s) were read differently by independent passes; flagged for review."
+   ],
+   "errors": [],
+   "details": [
+    {
+     "test": "MCV",
+     "wrong": [
+      "value",
+      "unit",
+      "range",
+      "status"
+     ],
+     "expected": [
+      "72.5",
+      "fL",
+      80,
+      100,
+      "LOW"
+     ],
+     "got": [
+      "",
+      null,
+      null,
+      null,
+      "UNKNOWN"
+     ],
+     "confidence_level": "low",
+     "flagged": true
+    },
+    {
+     "test": "Total Leucocyte Count",
+     "wrong": [
+      "unit"
+     ],
+     "expected": [
+      "7.2",
+      "x10^3/uL",
+      4.0,
+      11.0,
+      "NORMAL"
+     ],
+     "got": [
+      "7.2",
+      "%",
+      4.0,
+      11.0,
+      "NORMAL"
+     ],
+     "confidence_level": "low",
+     "flagged": true
+    }
+   ],
+   "tests_ordered": [],
+   "meds": []
+  },
+  {
+   "doc": "s07_photo_cbc.jpg",
+   "kind": "photo",
+   "detected_kind": "image",
+   "pages": 1,
+   "seconds": 14.5,
+   "text_token_recall": 0.7868,
+   "gt_rows": 12,
+   "value_correct": 12,
+   "missing_or_wrong_value": 0,
+   "extra_rows": 0,
+   "field_acc": {
+    "value": "12/12",
+    "unit": "11/12",
+    "range": "11/12",
+    "status": "12/12"
+   },
+   "field_counts": {
+    "value": [
+     12,
+     12
+    ],
+    "unit": [
+     11,
+     12
+    ],
+    "range": [
+     11,
+     12
+    ],
+    "status": [
+     12,
+     12
+    ]
+   },
+   "silent_errors": 0,
+   "flagged_errors": 2,
+   "header_correct": {
+    "name": true,
+    "age": true,
+    "sex": true,
+    "id": true
+   },
+   "needs_review": true,
+   "warnings": [
+    "Page 1: 2 numeric value(s) were read differently by independent passes; flagged for review."
+   ],
+   "errors": [],
+   "details": [
+    {
+     "test": "RBC Count",
+     "wrong": [
+      "range"
+     ],
+     "expected": [
+      "3.6",
+      "10^6/uL",
+      4.1,
+      5.1,
+      "LOW"
+     ],
+     "got": [
+      "3.6",
+      "10*6/uL",
+      41.0,
+      51.0,
+      "LOW"
+     ],
+     "confidence_level": "low",
+     "flagged": true
+    },
+    {
+     "test": "ESR",
+     "wrong": [
+      "unit"
+     ],
+     "expected": [
+      "38",
+      "mm/hr",
+      0,
+      20,
+      "HIGH"
+     ],
+     "got": [
+      "38",
+      "mnvhr",
+      0.0,
+      20.0,
+      "HIGH"
+     ],
+     "confidence_level": "medium",
+     "flagged": true
+    }
+   ],
+   "tests_ordered": [],
+   "meds": []
+  },
+  {
+   "doc": "s15_docx_cbc.docx",
+   "kind": "docx",
+   "detected_kind": "docx",
+   "pages": 1,
+   "seconds": 0.1,
+   "text_token_recall": 1.0,
+   "gt_rows": 12,
+   "value_correct": 12,
+   "missing_or_wrong_value": 0,
+   "extra_rows": 0,
+   "field_acc": {
+    "value": "12/12",
+    "unit": "12/12",
+    "range": "12/12",
+    "status": "12/12"
+   },
+   "field_counts": {
+    "value": [
+     12,
+     12
+    ],
+    "unit": [
+     12,
+     12
+    ],
+    "range": [
+     12,
+     12
+    ],
+    "status": [
+     12,
+     12
+    ]
+   },
+   "silent_errors": 0,
+   "flagged_errors": 0,
+   "header_correct": {
+    "name": true,
+    "age": true,
+    "sex": true,
+    "id": true
+   },
+   "needs_review": false,
+   "warnings": [],
+   "errors": [],
+   "details": [],
+   "tests_ordered": [],
+   "meds": []
+  }
+ ]
+}

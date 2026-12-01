@@ -1,0 +1,10 @@
+rules_version = '2';
+// CareChain keeps ALL medical data in its own backend database. Firestore is NOT used by the apps.
+// Deny every client read/write so that enabling Firestore in the console can never expose patient data.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

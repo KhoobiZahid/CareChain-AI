@@ -1,0 +1,95 @@
+
+# ==========================================
+# CARECHAIN AI - GITIGNORE
+# ==========================================
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+**/service-account*.json
+**/sa.json
+**/firebase-adminsdk*.json
+
+# Python Backend
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Patient records and uploaded documents
+storage_data/
+uploads/
+patient_data/
+medical_records/
+*.pdf
+*.docx
+
+# Flutter Application
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+build/
+.flutter-asset/
+.flutter-build/
+.flutter_cache/
+.flutter-plugins-dependencies
+
+# Android generated files
+**/android/.gradle/
+**/android/local.properties
+**/android/key.properties
+**/android/captures/
+**/android/app/debug/
+**/android/app/profile/
+**/android/app/release/
+
+# Web Dashboard / Node.js
+node_modules/
+dist/
+.npm/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# IDE settings
+.idea/
+.vscode/
+*.iml
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary and log files
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+# Firebase configuration files
+flutter_app/android/app/google-services.json
+flutter_app/lib/firebase_options.dart
+flutter_app/firebase.json
+
+# OCR output
+recognition_results.txt

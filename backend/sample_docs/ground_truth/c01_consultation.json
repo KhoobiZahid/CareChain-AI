@@ -1,0 +1,30 @@
+{
+ "name": "c01_consultation",
+ "patient": {
+  "name": "Ayesha Khan",
+  "age": "34",
+  "sex": "female",
+  "id": "CC-10428",
+  "doctor": "Dr. Imran Shah"
+ },
+ "tests": [],
+ "text": [
+  "Al-Shifa Diagnostic Laboratory, Peshawar",
+  "OUTPATIENT CONSULTATION NOTE",
+  "Patient Name: Ayesha Khan     Age/Sex: 34 Y / F     Patient ID: CC-10428",
+  "Collected: 10/03/2026     Reported: 10/03/2026     Referred By: Dr. Imran Shah",
+  "Chief Complaint: fatigue and breathlessness on exertion for 2 months",
+  "History: heavy menstrual periods, no known chronic illness",
+  "Examination: pallor present, BP 110/70, pulse 96/min",
+  "Diagnosis: ?anaemia - for evaluation",
+  "Tests advised: CBC, LFT, Ferritin",
+  "Advice: iron-rich diet, review with reports",
+  "Follow up after 2 weeks"
+ ],
+ "kind": "consultation",
+ "tests_ordered": [
+  "CBC",
+  "LFT",
+  "Ferritin"
+ ]
+}

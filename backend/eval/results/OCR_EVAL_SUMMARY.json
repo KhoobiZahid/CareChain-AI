@@ -1,0 +1,31 @@
+{
+ "by_category": {
+  "digital (text layer / DOCX)": {
+   "docs": 9,
+   "rows": 116,
+   "values_correct": 116,
+   "silent_errors": 0,
+   "flagged_errors": 0,
+   "mean_text_recall": 1.0
+  },
+  "scanned PDF": {
+   "docs": 2,
+   "rows": 39,
+   "values_correct": 34,
+   "silent_errors": 0,
+   "flagged_errors": 5,
+   "mean_text_recall": 0.853
+  },
+  "image / photo (incl. rotated, skewed, blurry, low-res, noisy)": {
+   "docs": 8,
+   "rows": 92,
+   "values_correct": 80,
+   "silent_errors": 0,
+   "flagged_errors": 20,
+   "mean_text_recall": 0.796
+  }
+ },
+ "documents": 19,
+ "rows": 247,
+ "values_correct": 230
+}
